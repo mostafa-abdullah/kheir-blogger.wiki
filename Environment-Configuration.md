@@ -13,7 +13,7 @@ This key is used to encrypt all your data, like sessions. To generate a new key,
 $ php artisan key:generate
 ```
 
-### - JWT Secret Key `SECRET_KEY`
+### - JWT Secret Key `JWT_SECRET`
 This key is used in encoding and decoding JWTs that are used in token-based authentication. In this project, these tokens are used for the mobile application. To generate the key, run the artisan command:
 ```
 $ php artisan jwt:generate
