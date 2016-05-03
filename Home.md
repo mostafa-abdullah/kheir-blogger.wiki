@@ -8,7 +8,7 @@ $ php artisan serve
 ```
 
 It will run on `localhost` port `8000`. The command has options to change the host and port configurations. To run the server forever, you will need something like
-**Supervisor**.
+[Supervisor](http://supervisord.org/index.html).
 
 #### Scheduling
 There are some scheduled tasks that run periodically. For example, the server needs to send notifications to volunteers registering for recently finished events to confirm their attendance. To run the schedule for only one time, run the following command:
