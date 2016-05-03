@@ -50,3 +50,9 @@ MAIL_DRIVER=smtp MAIL_HOST=smtp.gmail.com MAIL_PORT=587 MAIL_USERNAME=<< Your em
 'from' => ['address' => 'mostafaabdullahahmed@gmail.com', 'name' => 'Kheir Blogger'],
 ```
 Change the address to the email you entered in the .env file. Now the volunteer and the organization can reset their password and the email is sent from the entered email.
+
+#### API
+- CSRF verification is disabled for API routes.
+- API authentication is token-based authentication.
+- Since middlewares handle both web and mobile apps, the rejection depends on the HTTP request. If it is AJAX or wants JSON, the response will be JSON. Otherwise, a redirection will occur. Thus, for API requests, a header must be set with the key-value pair `accept: application/json`.
+Headersall api requests must have a header accept: application/json
