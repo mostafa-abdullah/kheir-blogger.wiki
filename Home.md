@@ -55,4 +55,3 @@ Change the address to the email you entered in the .env file. Now the volunteer 
 - CSRF verification is disabled for API routes.
 - API authentication is token-based authentication.
 - Since middlewares handle both web and mobile apps, the rejection depends on the HTTP request. If it is AJAX or wants JSON, the response will be JSON. Otherwise, a redirection will occur. Thus, for API requests, a header must be set with the key-value pair `accept: application/json`.
-Headersall api requests must have a header accept: application/json
