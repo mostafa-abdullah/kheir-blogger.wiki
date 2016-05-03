@@ -1,5 +1,5 @@
 # Kheir Blogger
-Welcome to the kheir-blogger wiki! This project is built using laravel 5.2.
+Welcome to the kheir-blogger wiki! This project is built using [laravel 5.2](https://github.com/mostafa-abdullah/kheir-blogger/blob/master/laravel.md).
 
 #### Server Deployment
 You can run the server using artisan:
