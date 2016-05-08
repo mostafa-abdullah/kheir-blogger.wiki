@@ -3,6 +3,7 @@
 - [Organization Authentication] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#organization-authentication)
 - [Volunteer Authentication] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#volunteer-authentication)
 
+---
 #### Homepage
 - Route: `/` or `home`.
 - Method: GET.
