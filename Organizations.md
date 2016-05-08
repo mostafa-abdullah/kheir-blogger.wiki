@@ -1,6 +1,6 @@
 ### Contents
-- [Organization Main Functionalities] ()
-- [Volunteer Interaction with Organization] ()
+- [Organization Main Functionalities] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Organizations#organization-main-functionalities)
+- [Volunteer Interaction with Organization] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Organizations#volunteer-interaction-with-organization)
 
 ---
 #### Organization Main Functionalities
@@ -31,8 +31,18 @@
 
 ##### 2. Organization Update
 ###### - Edit page
+- Route: organization/{id}/edit 
+    - `id`: organization id.
+- Method: GET.
+- Returned View: 
+- Purpose: Update the information of the organization.
 
 ###### - Update request
+- Route: organization/{id} 
+    - `id`: organization id.
+- Method: PATCH.
+- Body: `name`, `email`, `bio`, `slogan`, `phone`, `location`.
+- Effect: Information of the organization will be updated.
 
 ##### 3. Organization Deletion
 
