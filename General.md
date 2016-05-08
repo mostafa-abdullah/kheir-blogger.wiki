@@ -9,6 +9,7 @@
 - Method: GET.
 - Returned View: `home` for logged-in volunteers/organizations and `welcome` for anyone else.
 
+---
 #### Organization Authentication
 ##### 1. Organization Login
 ###### - Login page
@@ -64,6 +65,7 @@
 - Body: `email`, `password`, `password_confirmation`.
 - Effect: Organization's password will be updated with the new password.
 
+---
 #### Volunteer Authentication
 ##### 1. Volunteer Login
 ###### - Login page
