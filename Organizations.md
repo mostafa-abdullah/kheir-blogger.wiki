@@ -6,17 +6,33 @@
 #### Organization Main Functionalities
 ##### 1. Organization Profile
 ###### - Main profile
+- Route: `organization/{id}`.
+    - `id`: organization id.
+- Method: GET.
+- Returned View: `organization.show`.
 
 ###### - Events
+- Route: `organization/{id}/events`.
+    - `id`: organization id.
+- Method: GET.
+- Returned View: `event.index`.
 
 ###### - Reviews
+- Route: `organization/{id}/reviews`.
+    - `id`: organization id.
+- Method: GET.
+- Returned View: `organization.review.index`.
 
 ###### - Recommendations
-Route: `organization/{id}/recommendations`.
-Method: GET.
-Returned View: `organization.recommendation.index`.
+- Route: `organization/{id}/recommendations`.
+    - `id`: organization id.
+- Method: GET.
+- Returned View: `organization.recommendation.index`.
 
 ##### 2. Organization Update
+###### - Edit page
+
+###### - Update request
 
 ##### 3. Organization Deletion
 
@@ -52,7 +68,11 @@ The following functionalities are available only for volunteers.
 - Effect: Recommendation will be sent to the specified organization.
 
 ##### 3. Organization Reviewing
+###### - Review Page
 
+###### - Review Request
 
 ##### 4. Organization Blocking
+###### - Volunteer blocks an organization
 
+###### - Volunteer unblocks an organization
