@@ -104,7 +104,7 @@
 ###### - Reset Password page
 - Route: `password/reset/{token?}`.
 - Method: GET.
-- Returned View: `auth.passwords.reset_organization`.
+- Returned View: `auth.passwords.reset`.
 - Purpose: Submit a new password for the volunteer.
 
 ###### - Reset Password request
