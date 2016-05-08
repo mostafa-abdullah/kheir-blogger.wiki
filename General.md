@@ -44,10 +44,10 @@
 - Route: `password_organization/email`.
 - Method: POST.
 - Body: `email`.
-- Effect: An password reset link will be sent to the specified email.
+- Effect: A password reset link will be sent to the specified email.
 
 ###### - Reset Password page
-- Route: `password_organization/reset/{token}`.
+- Route: `password_organization/reset/{token?}`.
 - Method: GET.
 - Returned View: `auth.passwords.reset_organization`.
 - Purpose: Submit a new password for the organization.
@@ -57,3 +57,58 @@
 - Method: POST.
 - Body: `email`, `password`, `password_confirmation`.
 - Effect: Organization's password will be updated with the new password.
+
+#### Volunteer Authentication
+##### 1. Volunteer Login
+###### - Login page
+- Route: `login`.
+- Method: GET.
+- Returned View: `auth.login`.
+
+###### - Login request
+- Route: `login`.
+- Method: POST.
+- Body: `email`, `password`.
+- Effect: Volunteer will be logged-in and redirected to homepage.
+
+##### 2. Volunteer Registration
+###### - Register page
+- Route: `register`.
+- Method: GET.
+- Returned View: `auth.register`.
+
+###### - Register request
+- Route: `register`.
+- Method: POST.
+- Body: `first_name`, `last_name`, `email`, `password`, `password_confirmation`.
+- Effect: Volunteer will be registered, logged-in and redirected to homepage.
+
+##### 3. Volunteer Logout
+- Route: `logout`.
+- Method: GET.
+- Effect: Volunteer will be logged out and a redirection for the welcome page will occur.
+
+##### 4. Volunteer Password Reset
+###### - Forget password page
+- Route: `password/reset`.
+- Method: GET.
+- Returned View: `auth.passwords.email`.
+- Purpose: Submit email to send a password reset link to.
+
+###### - Forget password request
+- Route: `password/email`.
+- Method: POST.
+- Body: `email`.
+- Effect: A password reset link will be sent to the specified email.
+
+###### - Reset Password page
+- Route: `password/reset/{token?}`.
+- Method: GET.
+- Returned View: `auth.passwords.reset_organization`.
+- Purpose: Submit a new password for the volunteer.
+
+###### - Reset Password request
+- Route: `password/reset`.
+- Method: POST.
+- Body: `email`, `password`, `password_confirmation`.
+- Effect: Volunteer's password will be updated with the new password.
