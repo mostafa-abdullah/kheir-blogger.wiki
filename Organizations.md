@@ -38,14 +38,14 @@
 - Purpose: Update the information of the organization
 
 ###### - Update request
-- Route: organization/{id} 
+- Route: `organization/{id}`
     - `id`: organization id
 - Method: PATCH
 - Body: `name`, `email`, `bio`, `slogan`, `phone`, `location`
 - Effect: Information of the organization will be updated
 
 ##### 3. Organization Deletion
-- Route: organization/{id} 
+- Route: `organization/{id}`
     - `id`: organization id
 - Method: DELETE
 - Effect: Specified organization will be (soft) deleted and all its upcoming events will be (permanently) deleted
@@ -107,7 +107,7 @@ The following functionalities are available only for volunteers
 - Route: `organization/{id}/review/{r_id}`
      - `id`: organization id
      - `r_id`: review id
-- Method: PATH
+- Method: PATCH
 - Effect: review will be updated
 
 ###### - Deletion review
