@@ -1,0 +1,58 @@
+### Contents
+- [Organization Main Functionalities] ()
+- [Volunteer Interaction with Organization] ()
+
+---
+#### Organization Main Functionalities
+##### 1. Organization Profile
+###### - Main profile
+
+###### - Events
+
+###### - Reviews
+
+###### - Recommendations
+Route: `organization/{id}/recommendations`.
+Method: GET.
+Returned View: `organization.recommendation.index`.
+
+##### 2. Organization Update
+
+##### 3. Organization Deletion
+
+---
+#### Volunteer Interaction with Organization
+The following functionalities are available only for volunteers.
+
+##### 1. Organization Subscription
+###### - Volunteer subscribes for an organization
+- Route: `organization/{id}/subscribe`. 
+    - `id`: organization id.
+- Method: GET.
+- Effect: Volunteer will be subscribed for an organization receiving notifications about its new events.
+
+###### - Volunteer unsubscribes from an organization
+- Route: `organization/{id}/unsubscribe`.
+    - `id`: organization id.
+- Method: GET.
+- Effect: Volunteer will be unsubscribed from an organization and will stop receiving notifications about its new events.
+
+##### 2. Organization Recommendation
+###### - Recommendation page
+- Route: `organization/{id}/recommend`.
+    - `id`: organization id.
+- Method: GET.
+- Returned View: `organization.recommendation.create`.
+
+###### - Recommendation Request
+- Route: `organization/{id}/recommend`.
+    - `id`: organization id.
+- Method: POST.
+- Body: `recommendation`.
+- Effect: Recommendation will be sent to the specified organization.
+
+##### 3. Organization Reviewing
+
+
+##### 4. Organization Blocking
+
