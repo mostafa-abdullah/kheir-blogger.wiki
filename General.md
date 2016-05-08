@@ -35,16 +35,16 @@
 
 ##### 4. Organization Password Reset
 ###### - Forget password page
-Route: `password_organization/reset`.
-Method: GET.
-Returned View: `auth.passwords.email_organization`.
-Purpose: Submit email to send a password reset link to.
+- Route: `password_organization/reset`.
+- Method: GET.
+- Returned View: `auth.passwords.email_organization`.
+- Purpose: Submit email to send a password reset link to.
 
 ###### - Forget password request
-Route: `password_organization/email`.
-Method: POST.
-Body: `email`.
-Effect: An password reset link will be sent to the specified email.
+- Route: `password_organization/email`.
+- Method: POST.
+- Body: `email`.
+- Effect: An password reset link will be sent to the specified email.
 
 ###### - Reset Password page
 Route: `password_organization/reset/{token}`.
