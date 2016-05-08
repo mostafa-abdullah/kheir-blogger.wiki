@@ -4,6 +4,7 @@ For convenience, any mentioned routes will be relative to the root `ip-address:p
 
 
 These user stories can be broken down to the following Components:
+- [General] (missing.com): homepage and authentication
 - [Volunteers] (missing.com)
 - [Organizations] (missing.com)
 - [Events] (missing.com)
