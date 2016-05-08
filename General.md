@@ -1,39 +1,59 @@
 #### Homepage
-- Route: `/` or `/home`
-- Method: GET
+- Route: `/` or `home`.
+- Method: GET.
 - Returned View: `home` for logged-in volunteers/organizations and `welcome` for anyone else.
 
 #### Organization Authentication
 ##### 1. Organization Login
 ###### - Login page
-- Route: `/login_organization`.
+- Route: `login_organization`.
 - Method: GET.
 - Returned View: `auth.login_organization`.
-- Authenticated volunteers/organizations will be redirected to their homepage.
 
 ###### - Login request
-- Route: `/login_organization`.
+- Route: `login_organization`.
 - Method: POST.
 - Body: `email`, `password`.
-- If authentication is successful, organization will be logged-in and redirected to homepage.
+- Effect: Organization will be logged-in and redirected to homepage.
 
 ##### 2. Organization Registration
 ###### - Register page
-- Route: `/register_organization`.
+- Route: `register_organization`.
 - Method: GET.
 - Returned View: `auth.register_organization`.
-- Authenticated volunteers/organizations will be redirected to their homepage.
 
 ###### - Register request
-- Route: `/register_organization`.
+- Route: `register_organization`.
 - Method: POST.
 - Body: `name`, `email`, `password`, `password_confirmation`.
-- If registration is successful, organization will be logged-in and redirected to homepage.
+- Effect: Organization will be registered, logged-in and redirected to homepage.
 
 ##### 3. Organization Logout
-- Route: `/logout_organization`.
+- Route: `logout_organization`.
 - Method: GET.
-- If logout is successful, a redirection for the welcome page will occur.
+- Effect: Organization will be logged out and a redirection for the welcome page will occur.
 
 ##### 4. Organization Password Reset
-###### - Reset page to get email
+###### - Forget password page
+Route: `password_organization/reset`.
+Method: GET.
+Returned View: `auth.passwords.email_organization`.
+Purpose: Submit email to send a password reset link to.
+
+###### - Forget password request
+Route: `password_organization/email`.
+Method: POST.
+Body: `email`.
+Effect: An password reset link will be sent to the specified email.
+
+###### - Reset Password page
+Route: `password_organization/reset/{token}`.
+Method: GET.
+Returned View: `auth.passwords.reset_organization`.
+Purpose: Submit a new password for the organization.
+
+###### - Reset Password request
+Route: `password_organization/reset`.
+Method: POST.
+Body: `email`, `password`, `password_confirmation`.
+Effect: Organization's password will be updated with the new password.
