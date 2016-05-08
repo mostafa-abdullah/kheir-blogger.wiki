@@ -47,13 +47,13 @@
 - Effect: An password reset link will be sent to the specified email.
 
 ###### - Reset Password page
-Route: `password_organization/reset/{token}`.
-Method: GET.
-Returned View: `auth.passwords.reset_organization`.
-Purpose: Submit a new password for the organization.
+- Route: `password_organization/reset/{token}`.
+- Method: GET.
+- Returned View: `auth.passwords.reset_organization`.
+- Purpose: Submit a new password for the organization.
 
 ###### - Reset Password request
-Route: `password_organization/reset`.
-Method: POST.
-Body: `email`, `password`, `password_confirmation`.
-Effect: Organization's password will be updated with the new password.
+- Route: `password_organization/reset`.
+- Method: POST.
+- Body: `email`, `password`, `password_confirmation`.
+- Effect: Organization's password will be updated with the new password.
