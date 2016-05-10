@@ -1,3 +1,4 @@
+Admins are considered to be validators as well. However, they have more privileges
 ###### - Toggle Validator privilege
 - Route: `volunteer/{id}/validate`
     - `id`: volunteer id
@@ -38,6 +39,6 @@
 ###### - Delete event post
 - Route: `event/{id}/post/{p_id}/destroy`
      - `id`: event id
-     - `q_id`: post id
+     - `p_id`: post id
 - Method: DELETE
 - Authentication: Validator
