@@ -1,4 +1,4 @@
-###### - Toggle Validator privilage
+###### - Toggle Validator privilege
 - Route: `volunteer/{id}/validate`
     - `id`: volunteer id
 - Method: GET
