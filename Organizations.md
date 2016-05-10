@@ -125,7 +125,7 @@ The following functionalities are available only for volunteers
 - Effect: review will be updated
 - Authentication: Volunteer
 
-###### - Deletion review
+###### - Delete review
 - Route: `organization/{id}/review/{r_id}`
      - `id`: organization id
      - `r_id`: review id
