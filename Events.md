@@ -88,6 +88,43 @@
 - Authentication: Organization
 
 ##### 4. Event Review
+###### - Create page
+- Route: `event/{id}/review/create`
+     - `id`: organization id
+     - `r_id`: review id
+- Method: GET
+- Returned View: `event.review.create`
+- Authentication: Volunteer
+
+###### - Store request
+- Route: `event/{id}/review`
+     - `id`: event id
+- Method: POST
+- Effect: review will be created and added to the database
+- Authentication: Volunteer
+
+###### - Edit page
+- Route: `event/{id}/review/{r_id}/edit`
+     - `id`: event id
+- Method: GET
+- Returned View: `event.review.edit`
+- Authentication: Volunteer
+
+###### - Update request
+- Route: `event/{id}/review/{r_id}`
+     - `id`: event id
+     - `r_id`: review id
+- Method: PATCH
+- Effect: review will be updated
+- Authentication: Volunteer
+
+###### - Report review
+- Route: `event/{id}/review/{r_id}/report`
+     - `id`: event id
+     - `r_id`: review id
+- Method: GET
+- Effect: reports on this review will be incremented
+- Authentication: Volunteer
 
 ##### 5. Event Gallery
 ###### - Add photos page
