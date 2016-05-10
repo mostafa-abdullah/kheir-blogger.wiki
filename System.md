@@ -1,4 +1,4 @@
-#### System Schedule
+### System Schedule
 The system has a scheduler that performs some functions periodically. To run the schedule for only one time, run the following command:
 ```
 $ php artisan schedule:run
