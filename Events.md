@@ -52,6 +52,40 @@
 - Authentication: Organization
 
 ##### 3. Event Question
+###### - Show single question
+- Route: `event/{id}/question/{q_id}`
+    - `id`: event id
+    - `q_id`: question id
+- Method: GET
+- Returned View: `event.question.show`
+- Authentication: Website user, Question must be answered
+
+###### - Ask page
+- Route: `event/{id}/question/create`
+    - `id`: event id
+- Method: GET
+- Returned View: `event.question.create`
+- Authentication: Volunteer
+
+###### - Ask request
+- Route: `event/{id}/question`
+    - `id`: event id
+- Method: POST
+- Authentication: Volunteer
+
+###### - Answer page
+- Route: `event/{id}/question/answer`
+    - `id`: event id
+- Returned View: `event.question.answer`
+- Method: GET
+- Authentication: Organization
+
+###### - Answer request
+- Route: `event/{id}/question/{q_id}/answer`
+    - `id`: event id
+    - `q_id`: question id
+- Method: POST
+- Authentication: Organization
 
 ##### 4. Event Review
 
@@ -59,7 +93,7 @@
 
 ---
 #### Organization Control
-##### 2. Update Event
+##### 1. Create Event
 ###### - Create page
 - Route: `event/create`
 - Method: GET
