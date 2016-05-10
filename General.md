@@ -2,6 +2,7 @@
 - [Homepage] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#homepage)
 - [Organization Authentication] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#organization-authentication)
 - [Volunteer Authentication] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#volunteer-authentication)
+- [Search Engine] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General#search-engine)
 
 ---
 #### Homepage
@@ -20,7 +21,6 @@
 ###### - Login request
 - Route: `login_organization`.
 - Method: POST.
-- Body: `email`, `password`.
 - Effect: Organization will be logged-in and redirected to homepage.
 
 ##### 2. Organization Registration
@@ -32,7 +32,6 @@
 ###### - Register request
 - Route: `register_organization`.
 - Method: POST.
-- Body: `name`, `email`, `password`, `password_confirmation`.
 - Effect: Organization will be registered, logged-in and redirected to homepage.
 
 ##### 3. Organization Logout
@@ -50,7 +49,6 @@
 ###### - Forget password request
 - Route: `password_organization/email`.
 - Method: POST.
-- Body: `email`.
 - Effect: A password reset link will be sent to the specified email.
 
 ###### - Reset Password page
@@ -62,7 +60,6 @@
 ###### - Reset Password request
 - Route: `password_organization/reset`.
 - Method: POST.
-- Body: `email`, `password`, `password_confirmation`.
 - Effect: Organization's password will be updated with the new password.
 
 ---
@@ -76,7 +73,6 @@
 ###### - Login request
 - Route: `login`.
 - Method: POST.
-- Body: `email`, `password`.
 - Effect: Volunteer will be logged-in and redirected to homepage.
 
 ##### 2. Volunteer Registration
@@ -88,7 +84,6 @@
 ###### - Register request
 - Route: `register`.
 - Method: POST.
-- Body: `first_name`, `last_name`, `email`, `password`, `password_confirmation`.
 - Effect: Volunteer will be registered, logged-in and redirected to homepage.
 
 ##### 3. Volunteer Logout
@@ -106,7 +101,6 @@
 ###### - Forget password request
 - Route: `password/email`.
 - Method: POST.
-- Body: `email`.
 - Effect: A password reset link will be sent to the specified email.
 
 ###### - Reset Password page
@@ -118,5 +112,11 @@
 ###### - Reset Password request
 - Route: `password/reset`.
 - Method: POST.
-- Body: `email`, `password`, `password_confirmation`.
 - Effect: Volunteer's password will be updated with the new password.
+
+---
+#### Search Engine
+###### - Search Query
+- Route: `search`.
+- Method: POST.
+- Returned View: `search.result`
