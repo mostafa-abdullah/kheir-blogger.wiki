@@ -4,9 +4,9 @@ For convenience, any mentioned routes will be relative to the root `ip-address:p
 
 
 These user stories can be broken down to the following Components:
-- [General] (missing.com): homepage and authentication
-- [Volunteers] (missing.com)
-- [Organizations] (missing.com)
-- [Events] (missing.com)
-- [Admins and Validators] (missing.com)
-- [System] (missing.com)
+- [General] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/General)
+- [Volunteers] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Volunteers)
+- [Organizations] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Organizations)
+- [Events] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Events)
+- [Admins and Validators] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Admins-and-Validators)
+- [System] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/System)
