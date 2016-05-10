@@ -50,13 +50,6 @@
 - Effect: Information of the organization will be updated
 - Authentication: Organization
 
-##### 3. Organization Deletion
-- Route: `organization/{id}`
-    - `id`: organization id
-- Method: DELETE
-- Effect: Specified organization will be (soft) deleted and all its upcoming events will be (permanently) deleted
-- Authentication: Admin
-
 ---
 #### Volunteer Interaction with Organization
 The following functionalities are available only for volunteers
@@ -94,17 +87,15 @@ The following functionalities are available only for volunteers
 
 ##### 3. Organization Reviewing
 ###### - Create page
-- Route: `organization/{id}/review/{r_id}/create`
+- Route: `organization/{id}/review/create`
      - `id`: organization id
-     - `r_id`: review id
 - Method: GET
 - Returned View: `organization.review.create`
 - Authentication: Volunteer
 
 ###### - Store request
-- Route: `organization/{id}/review/{r_id}`
+- Route: `organization/{id}/review`
      - `id`: organization id
-     - `r_id`: review id
 - Method: POST
 - Effect: review will be created and added to the database
 - Authentication: Volunteer
@@ -124,14 +115,6 @@ The following functionalities are available only for volunteers
 - Method: PATCH
 - Effect: review will be updated
 - Authentication: Volunteer
-
-###### - Delete review
-- Route: `organization/{id}/review/{r_id}`
-     - `id`: organization id
-     - `r_id`: review id
-- Method: DELETE
-- Effect: review will be deleted
-- Authentication: Validator
 
 ###### - Report review
 - Route: `organization/{id}/review/{r_id}/report`
