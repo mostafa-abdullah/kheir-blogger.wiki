@@ -5,6 +5,13 @@ Admins are considered to be validators as well. However, they have more privileg
 - Method: GET
 - Authentication: Admin
 
+###### - Organization Deletion
+- Route: `organization/{id}`
+    - `id`: organization id
+- Method: DELETE
+- Effect: Specified organization will be (soft) deleted and all its upcoming events will be (permanently) deleted
+- Authentication: Admin
+
 ###### - View organizations
 - Route: `organizations`
 - Method: GET
@@ -41,4 +48,20 @@ Admins are considered to be validators as well. However, they have more privileg
      - `id`: event id
      - `p_id`: post id
 - Method: DELETE
+- Authentication: Validator
+
+###### - Delete organization review
+- Route: `organization/{id}/review/{r_id}`
+     - `id`: organization id
+     - `r_id`: review id
+- Method: DELETE
+- Effect: review will be deleted
+- Authentication: Validator
+
+###### - Delete event review
+- Route: `event/{id}/review/{r_id}`
+     - `id`: event id
+     - `r_id`: review id
+- Method: DELETE
+- Effect: review will be deleted
 - Authentication: Validator
