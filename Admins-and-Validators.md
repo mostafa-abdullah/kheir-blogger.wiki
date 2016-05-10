@@ -34,3 +34,10 @@
     - `viewed`: 1 for mark as _viewed_ and 0 for mark as _unviewed_
 - Method: POST
 - Authentication: Validator
+
+###### - Delete event post
+- Route: `event/{id}/post/{p_id}/destroy`
+     - `id`: event id
+     - `q_id`: post id
+- Method: DELETE
+- Authentication: Validator
