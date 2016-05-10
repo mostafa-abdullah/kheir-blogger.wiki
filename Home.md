@@ -11,17 +11,7 @@ It will run on `localhost` port `8000`. The command has options to change the ho
 [Supervisor](http://supervisord.org/index.html).
 
 #### Scheduling
-There are some scheduled tasks that run periodically. For example, the server needs to send notifications to volunteers registering for recently finished events to confirm their attendance. To run the schedule for only one time, run the following command:
-```
-$ php artisan schedule:run
-```
-
-To synchronize the schedule run, add this cron entry to the server:
-```
-* * * * * php /path/to/artisan schedule:run >> /dev/null 2>&1
-```
-
-Schedule commands can be found in `app/Console/Kernel.php`. Current commands are set to one minute for development. You can set them to more reasonable values in case of production.
+There are some scheduled tasks that run periodically. For setup, check [System Schedule] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/System#system-schedule).
 
 #### Elasticsearch Server
 Search engine works with Elasticsearch. For the engine to work, you will need to install Elasticsearch server and run it on the default port `9300`. organizations and events are added/deleted to the Elasticsearch index on their creation/deletion. For more control on the indices, two artisan commands are added
