@@ -1,1 +1,146 @@
-Events User Stories
+### Contents
+- [Event Page] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Volunteers#event-page)
+- [Organization Control] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Volunteers#organization-control)
+- [Volunteer Interaction] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Volunteers#volunteer-interaction)
+
+---
+#### Event Page
+##### 1. Main Page
+- Route: `event/{id}`
+    - `id`: event id
+- Method: GET
+- Returned View: `event.show`
+- Authentication: Website user
+
+##### 2. Event Post
+###### - Create page
+- Route: `event/{id}/post/create`
+     - `id`: event id
+- Method: GET
+- Returned View: `event.post.create`
+- Purpose: Create a new post
+- Authentication: Organization
+
+###### - Store request
+- Route: `event/{id}/post`
+     - `id`: event id
+- Method: POST
+- Effect: Post is created and stored in the database
+- Authentication: Organization
+
+###### - Edit page
+- Route: `event/{id}/post/create`
+     - `id`: event id
+- Method: GET
+- Returned View: `event.post.edit` 
+- Purpose: Update a post
+- Authentication: Organization
+
+###### - Update request
+- Route: `event/{id}/post/{p_id}`
+     - `id`: event id
+     - `p_id`: post id
+- Method: PATCH
+- Effect: Post is updated
+- Authentication: Organization
+
+###### - Delete event post
+- Route: `event/{id}/post/{p_id}/destroy`
+     - `id`: event id
+     - `p_id`: post id
+- Method: DELETE
+- Authentication: Organization
+
+##### 3. Event Question
+
+##### 4. Event Review
+
+##### 5. Event Gallery
+
+---
+#### Organization Control
+##### 2. Update Event
+###### - Create page
+- Route: `event/create`
+- Method: GET
+- Returned View: `event.create`
+- Purpose: Create a new event
+- Authentication: Organization
+
+###### - Store request
+- Route: `event`
+- Method: POST
+- Effect: Event will be created and stored in the databse
+- Authentication: Organization
+
+##### 2. Update Event
+###### - Edit page
+- Route: `event/{id}/edit`
+    - `id`: event id
+- Method: GET
+- Returned View: `event.edit`
+- Purpose: Update information of the event
+- Authentication: Organization
+
+###### - Update request
+- Route: `event/{id}`
+    - `id`: event id
+- Method: PATCH
+- Effect: Event information will be updated
+- Authentication: Organization
+
+##### 3. Cancel Event
+- Route: `event/{id}/cancel`
+    - `id`: event id
+- Method: DELETE
+- Authentication: Organization
+
+---
+#### Volunteer Interaction
+##### 1. Event Following
+###### - Follow event
+- Route: `event/{id}/follow`
+     - `id`: event id
+- Method: GET
+- Effect: The volunteer is now following the event receiving all related notifications
+- Authentication: Volunteer
+
+###### - Unfollow event
+- Route: `event/{id}/unfollow`
+     - `id`: event id
+- Method: GET
+- Effect: The volunteer will stop receiving related notifications
+- Authentication: Volunteer
+
+##### 2. Event Registration
+###### - Register for event
+- Route: `event/{id}/register`
+     - `id`: event id
+- Method: GET
+- Effect: The volunteer is now registered for the event, will receive related notifications and will be asked for attendance confirmation when the event ends
+- Authentication: Volunteer
+
+###### - Unregister from event
+- Route: `event/{id}/unregister`
+     - `id`: event id
+- Effect: The voluneer will stop receving related notifications
+- Method: GET
+- Authentication: Volunteer
+
+##### 3. Event Attendance Confirmation
+###### - Attend event
+- Route: `event/{id}/attend`
+     - `id`: event id
+- Method: GET
+- Effect: The volunteer will be considered as event attendee
+- Authentication: Volunteer
+
+###### - unattend event
+- Route: `event/{id}/unattend`
+     - `id`: event id
+- Method: GET
+- Effect: The volunteer will be considered that he/she didn't attend the event
+- Authentication: Volunteer
+
+
+
