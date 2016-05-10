@@ -8,3 +8,4 @@
     - [Events] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Events)
     - [Admins and Validators] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/Admins-and-Validators)
     - [System] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/System)
+- [API] (https://github.com/mostafa-abdullah/kheir-blogger/wiki/API)
