@@ -90,6 +90,51 @@
 ##### 4. Event Review
 
 ##### 5. Event Gallery
+###### - Add photos page
+- Route: `event/{id}/gallery/upload`
+    - `id`: event id
+- Method: GET
+- Returned View: `event.gallery.upload`
+- Purpose: upload some photos to be added to the event gallery
+- Authentication: Organization
+
+###### - Add photos request
+- Route: `event/{id}/gallery/upload`
+    - `id`: event id
+- Method: POST
+- Returned View: `event.gallery.caption`
+- Effect: photos are uploaded on the server in a temp directory. Captions for photos are needed
+- Authentication: Organization
+
+###### - Store photos request
+- Route: `event/{id}/gallery`
+    - `id`: event id
+- Method: POST
+- Effect: Photos are added to event gallery with captions
+- Authentication: Organization
+
+###### - Edit photo caption page
+- Route: `event/{id}/gallery/{photo_id}/edit`
+    - `id`: event id
+    - `photo_id`: photo id
+- Method: GET
+- Returned View: `event.gallery.edit`
+- Authentication: Organization
+
+###### - Update photo caption request
+- Route: `event/{id}/gallery/{photo_id}`
+    - `id`: event id
+    - `photo_id`: photo id
+- Method: PATCH
+- Effect: photo caption is updated
+- Authentication: Organization
+
+###### - Delete photo
+- Route: `event/{id}/gallery/{photo_id}`
+    - `id`: event id
+    - `photo_id`: photo id
+- Method: DELETE
+- Authentication: Organization
 
 ---
 #### Organization Control
