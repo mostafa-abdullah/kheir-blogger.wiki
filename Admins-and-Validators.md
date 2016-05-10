@@ -1,1 +1,36 @@
-Admins and Volunteers User Stories
+###### - Toggle Validator privilage
+- Route: `volunteer/{id}/validate`
+    - `id`: volunteer id
+- Method: GET
+- Authentication: Admin
+
+###### - View organizations
+- Route: `organizations`
+- Method: GET
+- Returned View: `admin.view-organizations`
+- Authentication: Validator
+
+###### - Ban volunteer
+- Route: `volunteer/{id}/ban`
+    - `id`: volunteer id
+- Method: GET
+- Authentication: Validator
+
+###### - View feedbacks
+- Route: `feedbacks`
+- Method: GET
+- Returned View: `admin.feedback`
+- Authentication: Validator
+
+###### - View event review reports
+- Route: `review/reports/event`
+- Method: GET
+- Returned View: `admin.event-review-reports`
+- Authentication: Validator
+
+###### - Toggle event review report _viewed_ property
+- Route: `review/reports/event/{id}/{viewed?}`
+    - `id`: event review id
+    - `viewed`: 1 for mark as _viewed_ and 0 for mark as _unviewed_
+- Method: POST
+- Authentication: Validator
